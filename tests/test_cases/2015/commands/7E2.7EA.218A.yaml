@@ -1,0 +1,24 @@
+# Synthetic boundary cases, including the owner-reported example word.
+command_id: 7E2.7EA.218A
+test_cases:
+- expected_values:
+    AQUA_POWER_RESOURCE_IB: -327680
+  response: 7EA06618A00000000
+- expected_values:
+    AQUA_POWER_RESOURCE_IB: -200000
+  response: 7EA06618A31E00000
+- expected_values:
+    AQUA_POWER_RESOURCE_IB: -10
+  response: 7EA06618A7FFF0000
+- expected_values:
+    AQUA_POWER_RESOURCE_IB: 0
+  response: 7EA06618A80000000
+- expected_values:
+    AQUA_POWER_RESOURCE_IB: 10
+  response: 7EA06618A80010000
+- expected_values:
+    AQUA_POWER_RESOURCE_IB: 3830
+  response: 7EA06618A817F0000
+- expected_values:
+    AQUA_POWER_RESOURCE_IB: 327670
+  response: 7EA06618AFFFF0000

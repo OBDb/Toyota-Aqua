@@ -817,7 +817,7 @@
   ]},
 { "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"21": "8A"}, "freq": 1,
   "signals": [
-    {"id": "AQUA_POWER_RESOURCE_IB", "path": "Engine", "fmt": { "len": 16, "max": 655022, "min": -327, "mul": 10, "add": -327.68, "unit": "milliamps" }, "name": "Power resource IB"}
+    {"id": "AQUA_POWER_RESOURCE_IB", "path": "Engine", "fmt": { "len": 16, "max": 327670, "min": -327680, "mul": 10, "add": -327680, "unit": "milliamps" }, "name": "Power resource IB"}
   ]},
 { "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"21": "8E"}, "freq": 1,
   "signals": [
